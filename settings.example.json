@@ -1,0 +1,23 @@
+{
+  "input_csv": "prepared_input.csv",
+  "output_directory": "new_results",
+  "columns": {
+    "subject_key": "subject",
+    "group_key": "group",
+    "index_date": "treatment_start",
+    "outcome": "endpoint",
+    "index_flag": "is_index"
+  },
+  "groups": [
+    "IRd",
+    "KRd"
+  ],
+  "features": [
+    "feature_001",
+    "feature_002",
+    "feature_003"
+  ],
+  "temporal_start": "2023-09-01",
+  "repeats": 3,
+  "bootstrap": 2000
+}
