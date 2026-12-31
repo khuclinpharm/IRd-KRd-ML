@@ -40,3 +40,9 @@ Eun Kyoung Chung, PharmD, PhD<br>
 Professor of Clinical Pharmacy<br>
 College of Pharmacy, Kyung Hee University<br>
 cekchung@khu.ac.kr
+
+For questions regarding the code, please contact:
+
+Taemin Park<br>
+College of Pharmacy, Kyung Hee University<br>
+ptyoon1@gmail.com
