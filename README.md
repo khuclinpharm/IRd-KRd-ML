@@ -36,6 +36,7 @@ Patient-level data are not publicly available due to privacy and institutional r
 
 ## Contact
 
-Eun Kyoung Chung, PharmD, PhD
-College of Pharmacy, Kyung Hee University
+Eun Kyoung Chung, PharmD, PhD<br>
+Professor of Clinical Pharmacy<br>
+College of Pharmacy, Kyung Hee University<br>
 cekchung@khu.ac.kr
